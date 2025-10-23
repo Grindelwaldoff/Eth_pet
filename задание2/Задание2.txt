@@ -1,0 +1,4 @@
+select hash, block_height, "from", "to", "value", gas, date from test_txs where block_height in (select block_height from test_txs order by block_height desc limit '10');
+
+в целом можно еще попробовать добавить индексацию - это должно еще дать доп результат
+на скринах можно увидеть результаты как с ней так и без нее
